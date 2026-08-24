@@ -25,7 +25,7 @@ ventana.geometry("380x300")
 ventana.config(padx=20, pady=20)
 
 # 2. Elementos visuales (Labels y Cuadros de texto)
-tk.Label(ventana, text="Calculadora de Presupuesto", font=("Arial", 14, "bold")).pack(pady=10)
+tk.Label(ventana, text="Calculadora de Nicolás", font=("Arial", 14, "bold")).pack(pady=10)
 
 tk.Label(ventana, text="Presupuesto total semanal ($):").pack(anchor="w")
 entry_presupuesto = tk.Entry(ventana)
@@ -36,7 +36,7 @@ entry_transporte = tk.Entry(ventana)
 entry_transporte.pack(fill="x", pady=5)
 
 # 3. Botón para ejecutar la acción
-btn_calcular = tk.Button(ventana, text="Calcular", command=calcular, bg="#1976d2", fg="white", font=("Arial", 10, "bold"))
+btn_calcular = tk.Button(ventana, text="Calcular mi saldo", command=calcular, bg="#04c935", fg="white", font=("Arial", 10, "bold"))
 btn_calcular.pack(pady=15)
 
 # 4. Etiqueta para mostrar el resultado
