@@ -1,0 +1,15 @@
+print("----------Tarjeta de presentación---------- ")  
+print("---Por favor introduce tus datos correctamente---") 
+Nombre = input("Nombre:")  
+Apellido = input("Apellido:") 
+Edad = int(input("Edad:"))
+Correo = input("Correo:")
+print("\n")
+print ("Nombre: " + Nombre) 
+print ("Apellido: " + Apellido) 
+print ("Edad: " + str(Edad)) 
+print ("Correo: " + Correo) 
+if Edad <= 18:
+    print ("ERROR!.")
+else:
+    print ("Bienvenido a la empresa " + Nombre + " " + Apellido)
